@@ -1,0 +1,11 @@
+transaction_id,customer_id,product,amount,date,category
+1,101,Laptop,1200,2024-01-01,Electronics
+2,102,Phone,800,2024-01-02,Electronics
+3,101,Book,20,2024-01-03,Books
+4,103,Shirt,50,2024-01-04,Clothing
+5,102,Shoes,100,2024-01-05,Clothing
+6,104,TV,1500,2024-01-06,Electronics
+7,105,Novel,15,2024-01-07,Books
+8,101,Jeans,60,2024-01-08,Clothing
+9,103,Tablet,300,2024-01-09,Electronics
+10,102,Magazine,5,2024-01-10,Books

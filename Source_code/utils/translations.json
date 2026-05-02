@@ -1,0 +1,18 @@
+{
+  "en": {
+    "window_title": "Analytica – Instant AI Data Analyst",
+    "upload_btn": "Upload CSV, Excel, or Text File",
+    "chat_placeholder": "e.g., Top 5 customers by revenue?",
+    "ai_title": "AI Business Insights",
+    "pdf_title": "Analytica – AI Analysis Report",
+    "slides_title": "Analytica – Data Intelligence Report"
+  },
+  "it": {
+    "window_title": "Analytica – Analisi Dati AI Istantanea",
+    "upload_btn": "Carica CSV, Excel o File di Testo",
+    "chat_placeholder": "es., Top 5 clienti per fatturato?",
+    "ai_title": "Approfondimenti AI Aziendali",
+    "pdf_title": "Analytica – Rapporto di Analisi AI",
+    "slides_title": "Analytica – Rapporto Intelligenza Dati"
+  }
+}
